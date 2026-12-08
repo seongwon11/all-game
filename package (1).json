@@ -1,0 +1,9 @@
+{
+  "name": "malang-survival",
+  "version": "1.0.0",
+  "description": "말랑 서바이벌 - 25인 탈락 랭킹 게임",
+  "main": "malang-survival.js",
+  "scripts": { "start": "node malang-survival.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "socket.io": "^4.8.1" }
+}
